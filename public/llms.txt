@@ -1,0 +1,7 @@
+## Pages
+- [-](/incidentedetalle): No description available
+- [Consultas - Sistema de Gestión de Incidentes](/consultas): Consulta y filtra incidentes con criterios avanzados.
+- [Dashboard - Sistema de Gestión de Incidentes](/dashboard): Panel principal con estadísticas y métricas de incidentes de TI
+- [Incidentes - Sistema de Gestión de Incidentes](/incidentes): Gestión completa de incidentes de TI con seguimiento detallado
+- [Mantenedores - Sistema de Gestión de Incidentes](/mantenedores): Administración de entidades del sistema.
+- [Tareas y Actividades - SGI](/tareasactividades): Gestión de tareas y actividades.
